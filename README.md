@@ -1,47 +1,53 @@
 # Hi, I'm Arup Halder
 
-I build **AI applications and backend services** with Python and Java, focusing on model evaluation, reliable APIs, and data correctness.
+I build **AI applications and reliable backends**: document extraction with human review, retrieval with traceable evidence, and services that handle retries and concurrent requests.
 
-Master of Applied Computer Science student at **Dalhousie University**, based in **Halifax, Canada**. Open to **junior AI engineering and backend software engineering roles in Canada**.
+Based in **Halifax, Canada** · Master of Applied Computer Science student at **Dalhousie University**. Open to **junior AI engineering and backend software engineering roles in Canada**.
 
 [Portfolio](https://beaprogram.github.io/) · [LinkedIn](https://www.linkedin.com/in/arup-halder) · [Email](mailto:aruphalder4602@gmail.com)
 
-## Selected projects
+## Selected engineering work
 
-### [OceanSight — applied computer vision](https://github.com/beaprogram/OceanSight)
-Marine-debris detection with video-disjoint data splits, model comparison, and a FastAPI inference service. Compared FP32 and INT8 ONNX deployment: model files shrink from **12.14 MB to 3.35 MB**, with accuracy and CPU-latency tradeoffs documented.
+### [PolicyTrace — retrieval with citations](https://github.com/beaprogram/policytrace)
+Searches versioned policies by question and effective date using BM25 and domain vocabulary. Returns the original clause or abstains when evidence is weak. Includes a **32-question synthetic regression benchmark**; the browser edition runs the Python ranker locally through WebAssembly.
 
-**Python · PyTorch · ONNX Runtime · FastAPI**  
-[Run the demo](https://github.com/beaprogram/OceanSight#quick-start-for-reviewers) · [Measured results and limitations](https://github.com/beaprogram/OceanSight/blob/main/docs/RESULTS.md)
+**Python · Information retrieval · BM25 · Pyodide**  
+[Try the application](https://beaprogram.github.io/policytrace/) · [Benchmark and individual results](https://github.com/beaprogram/policytrace/blob/main/benchmark.json)
 
-### [DecisionRail — reliable Java backend](https://github.com/beaprogram/Decision-Rail)
-A synthetic payment system built around safe retries, concurrent requests, and balanced accounting. Includes durable idempotency, a transactional outbox, ordered Kafka delivery, and integration tests for broker outages and recovery.
+### [ExtractCheck — document extraction and review](https://github.com/beaprogram/extractcheck)
+Extracts structured purchase-order and invoice fields with OCR and a local classifier. Reviewers can inspect highlighted source evidence, resolve arithmetic contradictions, and export approved values with an audit trail. Recorded **382/384 exact fields across 48 synthetic PDFs**; the benchmark is limited to the supported templates.
+
+**Python · FastAPI · scikit-learn · Tesseract · SQLite**  
+[Run the review workflow](https://github.com/beaprogram/extractcheck#try-the-demo) · [Evaluation](https://github.com/beaprogram/extractcheck/blob/main/evaluation.json)
+
+### [DecisionRail — reliable payment workflows](https://github.com/beaprogram/Decision-Rail)
+A synthetic payment backend with durable idempotency, concurrency-safe accounting, and ordered Kafka delivery through a transactional outbox. Integration tests exercise broker outages, retries, and recovery.
 
 **Java · Spring Boot · PostgreSQL · Kafka**  
-[Architecture](https://github.com/beaprogram/Decision-Rail/blob/main/docs/architecture.md) · [Verification evidence](https://github.com/beaprogram/Decision-Rail/blob/main/docs/verification.md) · [Recorded walkthrough](https://github.com/beaprogram/Decision-Rail/releases/tag/v0.10.0)
+[Architecture](https://github.com/beaprogram/Decision-Rail/blob/main/docs/architecture.md) · [Verification](https://github.com/beaprogram/Decision-Rail/blob/main/docs/verification.md) · [Recorded walkthrough](https://github.com/beaprogram/Decision-Rail/releases/tag/v0.10.0)
 
-### [Homebase — retrieval-augmented housing search](https://github.com/beaprogram/Homebase)
-A housing-search application connecting a React interface and Spring Boot API to a Python retrieval service. Uses sentence embeddings, PostgreSQL/pgvector, and Claude to answer questions using retrieved listing context.
+### [QueuePilot — durable job processing](https://github.com/beaprogram/queuepilot)
+Redis-backed jobs with fenced leases, delayed retries, dead-letter handling, and persistent recovery. Kubernetes verification exercises KEDA autoscaling with a 34-job workload. The hosted sample console uses a single worker; scaling evidence comes from the separate cluster run.
 
-**Python · FastAPI · pgvector · Spring Boot · React**  
-[AI service](https://github.com/beaprogram/Homebase/tree/main/ai-service) · [API tests](https://github.com/beaprogram/Homebase/blob/main/ai-service/app/tests/test_ask.py)
+**Node.js · Redis · Lua · Kubernetes · KEDA**  
+[Open the job console](https://queuepilot-8mk6.onrender.com/) · [Cluster evidence](https://github.com/beaprogram/queuepilot/blob/main/docs/kubernetes-evidence.json)
 
-### [HFX Connect — community-services backend](https://github.com/beaprogram/hfx-connect)
-An actively developed Halifax services directory with PostGIS nearby search, authenticated sessions, and moderated community contributions. Database integration tests cover authorization, ownership, and concurrent moderation decisions.
+### [OceanSight — applied computer vision](https://github.com/beaprogram/OceanSight)
+Marine-debris detection with video-disjoint data splits, model comparison, and FastAPI inference. Published results compare FP32 and INT8 ONNX models, including accuracy, model size, CPU timing, and evaluation limitations.
 
-**Java · Spring Boot · PostgreSQL/PostGIS · Next.js · Testcontainers**  
-[API documentation](https://github.com/beaprogram/hfx-connect/blob/main/docs/api/README.md) · [Integration tests](https://github.com/beaprogram/hfx-connect/tree/main/backend/src/test/java/com/hfxconnect)
+**Python · PyTorch · ONNX Runtime · FastAPI**  
+[Results and limitations](https://github.com/beaprogram/OceanSight/blob/main/docs/RESULTS.md) · [Run locally](https://github.com/beaprogram/OceanSight#quick-start-for-reviewers)
 
-## More engineering work
+### [ClearLedger — reconciliation and independent review](https://github.com/beaprogram/clearledger)
+A local payment-reconciliation simulation with explainable matching, split allocations, independent approval, and replay of frozen inputs. Includes real Oracle integration checks and browser verification of the review workflow.
 
-- **[Agent Platform](https://github.com/beaprogram/agent-platform)** — AWS coursework: a Python agent loop, document ingestion and semantic retrieval, with Lambda, DynamoDB, Cognito, and Terraform.
-- **[Joule Ledger](https://github.com/beaprogram/Joule-Ledger)** — Python/SQLite pipeline and Streamlit dashboard for 2022–2024 energy-program actuals, with source traceability and data validation.
+**Java · Spring Boot · Oracle · Angular**  
+[Walkthrough](https://github.com/beaprogram/clearledger#three-minute-walkthrough) · [Verification and boundaries](https://github.com/beaprogram/clearledger/blob/main/docs/verification.md)
 
-## Tools I use
+## Core toolkit
 
-**AI & backend:** Python, FastAPI, Java, Spring Boot, REST APIs  
-**Data:** PostgreSQL, pgvector, PostGIS, SQL  
-**Testing & delivery:** pytest, JUnit, Testcontainers, Docker, GitHub Actions  
-**Interfaces:** TypeScript, React, Next.js
+**AI & data:** Python, scikit-learn, PyTorch, OCR, information retrieval, SQL  
+**Backend:** Java, Spring Boot, FastAPI, Node.js, PostgreSQL, Oracle, Redis  
+**Quality & delivery:** pytest, JUnit, Testcontainers, Playwright, Docker, GitHub Actions
 
-My project documentation includes setup instructions, design decisions, tests, and known limitations so you can inspect the engineering behind each project.
+Each project links its implementation to runnable examples, verification evidence, and known limitations.
