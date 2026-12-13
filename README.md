@@ -11,6 +11,8 @@ I build AI applications and reliable backends in Halifax, Nova Scotia. Dalhousie
 | [ClientFlow](https://github.com/beaprogram/ClientFlow) | AI-assisted onboarding with human review | 0 duplicate CRM clients across 30 concurrent approvals | TypeScript, Fastify, PostgreSQL, React |
 | [dispatch-core](https://github.com/beaprogram/dispatch-core) | Courier dispatch on the Halifax road network | Quadtree 771.9x faster than a linear scan at 100,000 points | Python, OpenStreetMap, pytest, Hypothesis |
 
+**Open source** · [Pull request #177 to BlueSeer ERP](https://github.com/blueseerERP/blueseer/pull/177): six targeted refactorings for code quality (open, under review)
+
 **Stack** · Python, Java, SQL, TypeScript, FastAPI, Spring Boot, React, PostgreSQL, Redis, Docker, Kubernetes, pytest, scikit-learn, PyTorch
 
 [Portfolio](https://beaprogram.github.io/) · [LinkedIn](https://www.linkedin.com/in/arup-halder) · [Email](mailto:aruphalder2526@gmail.com)
