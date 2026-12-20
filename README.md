@@ -9,10 +9,10 @@ I build backend services that stay correct through retries, concurrent requests 
 ## Featured projects
 
 **[Decision-Rail](https://github.com/beaprogram/Decision-Rail)** · Java 21, Spring Boot, PostgreSQL, Kafka, React<br>
-Payment lifecycle engine with idempotent commands, balanced ledgers and ordered event delivery. A local load test stopped Kafka for 25 seconds and none of 3,000 requests failed. 504 automated tests.
+Payment lifecycle engine with idempotent commands, balanced ledgers and ordered event delivery. A local load test stopped Kafka for 25 seconds and none of 3,000 requests failed. 505 automated tests.
 
 **[HFX Connect](https://github.com/beaprogram/hfx-connect)** · Java 21, Spring Boot, PostGIS, Next.js<br>
-Halifax community-services directory with map search. Moderators review public submissions, and row locks stop two of them from deciding the same one. 1,277 tests passing in CI.
+Halifax community-services directory with map search. Moderators review public submissions, and row locks stop two of them from deciding the same one. 1,280 tests passing in CI.
 
 **[ClientFlow](https://github.com/beaprogram/ClientFlow)** · TypeScript, Fastify, PostgreSQL, React, Claude API<br>
 Reads client documents, flags anything that disagrees with the form, and waits for human approval. A local benchmark with a stub extractor delivered 30 approvals without a duplicate CRM record.
@@ -34,7 +34,7 @@ Serverless assistant with a bounded tool-calling loop, session memory and retrie
 
 - Seven merged pull requests in the team's private Django and React codebase, covering session verification, Java, C# and Python analysis summaries, atomic report publication and GitLab repository connections.
 - [Spring Framework case study](https://github.com/beaprogram/spring-framework/blob/case-study/spring-expression-architecture/case-study/README.md): 1,077 functional tests passed and none failed with a deliberate architecture violation in place. DCode flagged the violation and confirmed the repair.
-- Contributing co-author on a related manuscript, not yet published.
+- Contributing co-author on a related research manuscript.
 
 ## Technical skills
 
