@@ -12,13 +12,13 @@ I build backend services that stay correct through retries, concurrent requests 
 Payment lifecycle engine with idempotent commands, balanced ledgers and ordered event delivery. A local load test stopped Kafka for 25 seconds and none of 3,000 requests failed. 505 automated tests.
 
 **[HFX Connect](https://github.com/beaprogram/hfx-connect)** · Java 21, Spring Boot, PostGIS, Next.js<br>
-Halifax community-services directory with map search. Moderators review public submissions, and row locks stop two of them from deciding the same one. 1,280 tests passing in CI.
-
-**[ClientFlow](https://github.com/beaprogram/ClientFlow)** · TypeScript, Fastify, PostgreSQL, React, Claude API<br>
-Reads client documents, flags anything that disagrees with the form, and waits for human approval. A local benchmark with a stub extractor delivered 30 approvals without a duplicate CRM record.
+Halifax community-services directory with map search. Row locks stop two moderators deciding the same submission, and a refresh token replayed in parallel ends the whole sign-in. 1,300 tests passing in CI.
 
 **[WireCheck](https://github.com/beaprogram/wirecheck-qa)** · Java 21, Spring Boot, Selenium, Cucumber, JMeter<br>
 Wire-transfer simulator built to be tested. Its contention run exposed a planted balance race that every functional suite missed. [Live demo](https://wirecheck.onrender.com/login) · [Test report](https://beaprogram.github.io/wirecheck-qa/)
+
+**[Homebase](https://github.com/beaprogram/Homebase)** · Java 21, Spring Boot, React, FastAPI, pgvector<br>
+Toronto housing search with questions answered from the listings. On 30 hand-labelled queries, a relevant listing ranked in the top three for 28. 104 tests in CI, including 25 browser tests. [Live demo](https://homebase-frontend-54zw.onrender.com/)
 
 **[OceanSight](https://github.com/beaprogram/OceanSight)** · Python, PyTorch, ONNX Runtime, FastAPI<br>
 Marine debris detector evaluated on held-out videos. After I traced a broken INT8 export, the model file shrank by 72% while mAP50-95 moved from 0.274 to 0.268. [Live demo](https://oceansight-edge.streamlit.app/)
@@ -26,7 +26,7 @@ Marine debris detector evaluated on held-out videos. After I traced a broken INT
 **[Agent Platform](https://github.com/beaprogram/agent-platform)** · AWS Lambda, API Gateway, DynamoDB, Terraform<br>
 Serverless assistant with a bounded tool-calling loop, session memory and retrieval that returns the source and similarity score behind each answer.
 
-<sub>Free-tier demos sleep when idle and can take a minute or two to wake.</sub>
+<sub>Free-tier demos sleep when idle and can take a minute or two to wake. A [scheduled check](https://github.com/beaprogram/beaprogram/actions/workflows/demo-checks.yml) visits them twice a day.</sub>
 
 ## Research and collaboration
 
