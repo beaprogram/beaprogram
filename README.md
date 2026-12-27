@@ -33,7 +33,7 @@ I build backends that keep data correct when requests repeat or a dependency fai
 - Raised Recall@3 from 0.56 to 0.93 on 32 held-out questions by applying price, type and area filters in SQL before the vector search.
 - Tested on 20 synthetic listings. The language model's answers are not scored yet.
 
-[Live demo](https://homebase-frontend-54zw.onrender.com/) (search only) · [Evaluation](https://github.com/beaprogram/Homebase/blob/main/ai-service/eval/README.md)
+[Walkthrough](https://beaprogram.github.io/#project-homebase) · [Evaluation](https://github.com/beaprogram/Homebase/blob/main/ai-service/eval/README.md)
 
 ### [WireCheck](https://github.com/beaprogram/wirecheck-qa)
 
