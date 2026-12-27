@@ -41,7 +41,7 @@ I build backends that keep data correct when requests repeat or a dependency fai
 
 - A wire-transfer simulator. A race condition I planted passed every functional suite, then failed 475 requests in a one-minute contention run.
 
-[Live demo](https://wirecheck.onrender.com/login) · [Test report](https://beaprogram.github.io/wirecheck-qa/) · [Evidence](https://github.com/beaprogram/wirecheck-qa/blob/main/docs/evidence/phase7-performance-check.md)
+[Live demo](https://wirecheck.onrender.com/login) · [Demo sign-in](https://github.com/beaprogram/wirecheck-qa#wirecheck) · [Walkthrough without the demo](docs/wirecheck-walkthrough.md) · [Test report](https://beaprogram.github.io/wirecheck-qa/) · [Evidence](https://github.com/beaprogram/wirecheck-qa/blob/main/docs/evidence/phase7-performance-check.md)
 
 ### [HFX Connect](https://github.com/beaprogram/hfx-connect)
 
