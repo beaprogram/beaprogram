@@ -12,7 +12,7 @@ I build backends that keep data correct when requests repeat or a dependency fai
 
 *Java, Spring Boot, PostgreSQL, Kafka*
 
-- No failed requests out of 3,000 in a local load test that stopped Kafka for 25 seconds. Waiting events arrived within 22 seconds of its return.
+- No failed requests out of 3,000 in a local load test with a 36-second Kafka outage. Waiting events arrived within 22 seconds of its return.
 - A payment, its ledger entries and its outgoing event are saved in one transaction. Consumers ignore repeats. All money is synthetic.
 
 [Demo video](https://github.com/beaprogram/Decision-Rail/releases/download/v0.10.0/visitor-walkthrough.webm) · [Failure cases](https://github.com/beaprogram/Decision-Rail/blob/main/docs/architecture.md) · [Load tests](https://github.com/beaprogram/Decision-Rail/blob/main/docs/performance.md)
