@@ -65,6 +65,5 @@ Free demos sleep when idle. The first visit can take a few minutes.
 
 - **DCode, Dalhousie University.** Checks whether code follows its intended architecture. In a [Spring Framework case study](https://github.com/beaprogram/spring-framework/blob/case-study/spring-expression-architecture/case-study/README.md), it reported a design violation that all 1,077 functional tests missed. Seven of my pull requests are merged in the private repository.
 - **BlueSeer ERP.** An [open refactoring pull request](https://github.com/blueseerERP/blueseer/pull/177) to a Java system.
-- **Spring for Apache Kafka.** An [open pull request (#5156)](https://github.com/spring-projects/spring-kafka/pull/5156), developed with Claude.
 
 I use AI coding tools, and many of my commits carry an AI co-author credit.
