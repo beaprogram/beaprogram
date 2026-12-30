@@ -2,7 +2,7 @@
 
 **Backend and applied AI engineer. Java, Spring Boot, Python, FastAPI, PostgreSQL.**
 
-I build backends that keep data correct when requests repeat or a dependency fails, and AI features with measured results. I study for a Master of Applied Computer Science at Dalhousie University in Halifax and am open to software engineering roles in Canada.
+I build backends that keep data correct when requests repeat or a dependency fails, and AI features with measured results. I completed a Master of Applied Computer Science at Dalhousie University in Halifax in December 2026 and am open to software engineering roles in Canada.
 
 [Portfolio](https://beaprogram.github.io/) · [LinkedIn](https://www.linkedin.com/in/arup-halder) · [aruphalder2526@gmail.com](mailto:aruphalder2526@gmail.com)
 
