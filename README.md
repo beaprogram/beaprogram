@@ -4,7 +4,7 @@
 
 I build backends that keep data correct when requests repeat or a dependency fails, and AI features with measured results. I study for a Master of Applied Computer Science at Dalhousie University in Halifax and am open to software engineering roles in Canada.
 
-[Portfolio](https://beaprogram.github.io/) · [LinkedIn](https://www.linkedin.com/in/arup-halder)
+[Portfolio](https://beaprogram.github.io/) · [LinkedIn](https://www.linkedin.com/in/arup-halder) · [aruphalder2526@gmail.com](mailto:aruphalder2526@gmail.com)
 
 ## Projects
 
@@ -15,7 +15,7 @@ I build backends that keep data correct when requests repeat or a dependency fai
 - No failed requests out of 3,000 in a local load test that stopped Kafka for 25 seconds. Waiting events arrived within 22 seconds of its return.
 - A payment, its ledger entries and its outgoing event are saved in one transaction. Consumers ignore repeats. All money is synthetic.
 
-[Demo video](https://github.com/beaprogram/Decision-Rail/releases/download/v0.10.0/visitor-walkthrough.webm) · [Failure cases](https://github.com/beaprogram/Decision-Rail/blob/main/docs/architecture.md) · [Load tests](https://github.com/beaprogram/Decision-Rail/blob/main/docs/performance.md)
+[Demo video](https://github.com/beaprogram/Decision-Rail/releases/download/v0.10.0/visitor-walkthrough.webm) · [Run it in Codespaces](https://codespaces.new/beaprogram/Decision-Rail?quickstart=1) · [Failure cases](https://github.com/beaprogram/Decision-Rail/blob/main/docs/architecture.md) · [Load tests](https://github.com/beaprogram/Decision-Rail/blob/main/docs/performance.md)
 
 ### [OceanSight](https://github.com/beaprogram/OceanSight)
 
@@ -65,5 +65,6 @@ Free demos sleep when idle. The first visit can take a few minutes.
 
 - **DCode, Dalhousie University.** Checks whether code follows its intended architecture. In a [Spring Framework case study](https://github.com/beaprogram/spring-framework/blob/case-study/spring-expression-architecture/case-study/README.md), it reported a design violation that all 1,077 functional tests missed. Seven of my pull requests are merged in the private repository.
 - **BlueSeer ERP.** An [open refactoring pull request](https://github.com/blueseerERP/blueseer/pull/177) to a Java system.
+- **Spring for Apache Kafka.** An [open pull request (#5156)](https://github.com/spring-projects/spring-kafka/pull/5156), developed with Claude.
 
 I use AI coding tools, and many of my commits carry an AI co-author credit.
